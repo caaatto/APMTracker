@@ -1,0 +1,20 @@
+## Interface: 120000, 120001, 120005, 120007, 120100
+## Title: APM Tracker
+## Notes: Live actions per minute, plus a per-fight history.
+## Author: Catto
+## Version: 1.0.0
+## IconTexture: Interface\Icons\spell_nature_bloodlust
+## SavedVariables: APMTrackerDB
+## X-ActionSource: UNIT_SPELLCAST_SUCCEEDED (completed casts only, no auto-attacks)
+
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0.lua
+
+Core.lua
+Tracker.lua
+Stats.lua
+UI.lua
+History.lua
+Tests.lua
